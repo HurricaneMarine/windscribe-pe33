@@ -1,4 +1,4 @@
-
+Enhance your Windscribe experience with professional Windscribe Addon | 24/7-support + static-IP, the #1 addon. Includes 24/7-support and static-IP for a safer and more private
 
 
 
